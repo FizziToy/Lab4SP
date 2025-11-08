@@ -1,0 +1,14 @@
+/home/fizzitoy/lab4sp/Lab4SP/bin/Debug/net8.0/Lab4SP
+/home/fizzitoy/lab4sp/Lab4SP/bin/Debug/net8.0/Lab4SP.deps.json
+/home/fizzitoy/lab4sp/Lab4SP/bin/Debug/net8.0/Lab4SP.runtimeconfig.json
+/home/fizzitoy/lab4sp/Lab4SP/bin/Debug/net8.0/Lab4SP.dll
+/home/fizzitoy/lab4sp/Lab4SP/bin/Debug/net8.0/Lab4SP.pdb
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.GeneratedMSBuildEditorConfig.editorconfig
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.AssemblyInfoInputs.cache
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.AssemblyInfo.cs
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.csproj.CoreCompileInputs.cache
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.dll
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/refint/Lab4SP.dll
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.pdb
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/Lab4SP.genruntimeconfig.cache
+/home/fizzitoy/lab4sp/Lab4SP/obj/Debug/net8.0/ref/Lab4SP.dll
